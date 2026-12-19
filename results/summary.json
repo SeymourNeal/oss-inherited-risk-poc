@@ -1,0 +1,143 @@
+{
+  "generated_at_utc": "2026-12-19T08:11:41Z",
+  "notes": {
+    "sbom_filter": "CycloneDX type='file' hash records excluded; components whose observed syft:location:*:path values all fall in test-fixture paths are excluded; components without valid versioned PURLs are split into NO_REGISTRY_PURL and UNVERSIONED_PURL.",
+    "scorecard_coverage_formula": "SCORED / unique_versioned_deps * 100"
+  },
+  "projects": [
+    {
+      "project": "scorecard",
+      "language": "Go",
+      "repo": "github.com/ossf/scorecard",
+      "top_level_scorecard": {
+        "scorecard_status": "SCORED",
+        "score": 8.6,
+        "checks": {
+          "Maintained": 10,
+          "Branch-Protection": 5,
+          "Pinned-Dependencies": 9,
+          "Vulnerabilities": 5
+        }
+      },
+      "unique_versioned_deps": 660,
+      "no_registry_purl_entries": 0,
+      "unversioned_purl_entries": 0,
+      "total_entries": 660,
+      "excluded_test_fixture_entries": 62,
+      "excluded_test_fixture_examples": [
+        "actions/checkout@v2 (checks/raw/testdata/.github/workflows/airflows-codeql.yaml)",
+        "github/codeql-action@v1 (checks/raw/testdata/.github/workflows/airflows-codeql.yaml)",
+        "hadolint/hadolint-action@v3.1.0 (checks/raw/testdata/.github/workflows/github-hadolint-workflow.yaml)"
+      ],
+      "scorecard_coverage_pct": 81.5,
+      "scorecard_coverage_all_entries_pct": 81.5,
+      "scorecard_status_counts": {
+        "SCORED": 538,
+        "MISSING_SCORECARD": 88,
+        "NON_GITHUB_SOURCE_REPO": 34,
+        "MISSING_SOURCE_REPO": 0,
+        "NO_REGISTRY_PURL": 0,
+        "UNVERSIONED_PURL": 0,
+        "API_ERROR": 0
+      },
+      "osv_status_counts": {
+        "OK": 660,
+        "NO_REGISTRY_PURL": 0,
+        "UNVERSIONED_PURL": 0,
+        "API_ERROR": 0
+      },
+      "osv_error_count": 0,
+      "deps_score_below_5": 260,
+      "deps_maintained_zero": 232,
+      "deps_with_osv_vulns": 4
+    },
+    {
+      "project": "poetry",
+      "language": "Python",
+      "repo": "github.com/python-poetry/poetry",
+      "top_level_scorecard": {
+        "scorecard_status": "MISSING_SCORECARD",
+        "score": null,
+        "checks": {
+          "Maintained": null,
+          "Branch-Protection": null,
+          "Pinned-Dependencies": null,
+          "Vulnerabilities": null
+        }
+      },
+      "unique_versioned_deps": 90,
+      "no_registry_purl_entries": 0,
+      "unversioned_purl_entries": 3,
+      "total_entries": 93,
+      "excluded_test_fixture_entries": 43,
+      "excluded_test_fixture_examples": [
+        "missing@1.2.3 (tests/fixtures/deleted_directory_dependency/poetry.lock)",
+        "demo@0.1.0 (tests/fixtures/inspection/demo_only_requires_txt.egg-info/PKG-INFO)",
+        "sampleproject@1.3.1 (tests/fixtures/old_lock/poetry.lock)"
+      ],
+      "scorecard_coverage_pct": 76.7,
+      "scorecard_coverage_all_entries_pct": 74.2,
+      "scorecard_status_counts": {
+        "SCORED": 69,
+        "MISSING_SCORECARD": 19,
+        "NON_GITHUB_SOURCE_REPO": 1,
+        "MISSING_SOURCE_REPO": 1,
+        "NO_REGISTRY_PURL": 0,
+        "UNVERSIONED_PURL": 3,
+        "API_ERROR": 0
+      },
+      "osv_status_counts": {
+        "OK": 90,
+        "NO_REGISTRY_PURL": 0,
+        "UNVERSIONED_PURL": 3,
+        "API_ERROR": 0
+      },
+      "osv_error_count": 0,
+      "deps_score_below_5": 23,
+      "deps_maintained_zero": 12,
+      "deps_with_osv_vulns": 1
+    },
+    {
+      "project": "ripgrep",
+      "language": "Rust",
+      "repo": "github.com/BurntSushi/ripgrep",
+      "top_level_scorecard": {
+        "scorecard_status": "SCORED",
+        "score": 5.4,
+        "checks": {
+          "Maintained": 10,
+          "Branch-Protection": -1,
+          "Pinned-Dependencies": 0,
+          "Vulnerabilities": null
+        }
+      },
+      "unique_versioned_deps": 78,
+      "no_registry_purl_entries": 12,
+      "unversioned_purl_entries": 0,
+      "total_entries": 90,
+      "excluded_test_fixture_entries": 0,
+      "excluded_test_fixture_examples": [],
+      "scorecard_coverage_pct": 88.5,
+      "scorecard_coverage_all_entries_pct": 76.7,
+      "scorecard_status_counts": {
+        "SCORED": 69,
+        "MISSING_SCORECARD": 9,
+        "NON_GITHUB_SOURCE_REPO": 0,
+        "MISSING_SOURCE_REPO": 0,
+        "NO_REGISTRY_PURL": 12,
+        "UNVERSIONED_PURL": 0,
+        "API_ERROR": 0
+      },
+      "osv_status_counts": {
+        "OK": 78,
+        "NO_REGISTRY_PURL": 12,
+        "UNVERSIONED_PURL": 0,
+        "API_ERROR": 0
+      },
+      "osv_error_count": 0,
+      "deps_score_below_5": 28,
+      "deps_maintained_zero": 19,
+      "deps_with_osv_vulns": 1
+    }
+  ]
+}

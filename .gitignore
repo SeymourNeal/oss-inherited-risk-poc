@@ -1,0 +1,4 @@
+targets/
+__pycache__/
+*.pyc
+.venv/
